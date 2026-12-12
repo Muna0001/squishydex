@@ -184,8 +184,59 @@ async function importSquishyJapan() {
   return { items, listings };
 }
 
+// ------------------------------------------------------- previous snapshot
+// If a shop's feed fails (e.g. squishy-japan.com started answering 403 to
+// CI runners on 2026-10-16), keep that shop's last good items and listings
+// instead of failing the whole daily job. Listings keep their old
+// lastChecked, so the app stays stale-but-honest, same as the Amazon check.
+function readPreviousSnapshot() {
+  try {
+    const prev = readFileSync(OUT_PATH, "utf8");
+    const itemsMatch = prev.match(/importedSquishies: Squishy\[\] = (\[[\s\S]*?\]);\n\nexport const/);
+    const listingsMatch = prev.match(/importedStockListings: StockListing\[\] = (\[[\s\S]*\]);\s*$/);
+    return {
+      items: itemsMatch ? JSON.parse(itemsMatch[1]) : [],
+      listings: listingsMatch ? JSON.parse(listingsMatch[1]) : [],
+    };
+  } catch {
+    return { items: [], listings: [] };
+  }
+}
+
+const previous = readPreviousSnapshot();
+
+function previousFor(retailerId, imageSource) {
+  const items = previous.items.filter((i) => i.imageSource === imageSource);
+  const ids = new Set(items.map((i) => i.id));
+  const listings = previous.listings.filter((l) => l.retailerId === retailerId && ids.has(l.squishyId));
+  return { items, listings };
+}
+
+const FEEDS = [
+  { label: "iBloom", run: importIbloom, retailerId: "i-bloom-shop", imageSource: "i-BLOOM official shop" },
+  { label: "Squishy Japan", run: importSquishyJapan, retailerId: "squishy-japan", imageSource: "Squishy Japan" },
+];
+
 // ------------------------------------------------------------------ main
-const [ibloom, sj] = await Promise.all([importIbloom(), importSquishyJapan()]);
+const results = await Promise.allSettled(FEEDS.map((f) => f.run()));
+const failed = [];
+const [ibloom, sj] = results.map((r, i) => {
+  if (r.status === "fulfilled") return r.value;
+  const feed = FEEDS[i];
+  failed.push(feed.label);
+  const kept = previousFor(feed.retailerId, feed.imageSource);
+  // ::warning:: shows up as an annotation on the Actions run.
+  console.log(
+    `::warning::${feed.label} feed failed (${r.reason?.message ?? r.reason}); ` +
+      `keeping ${kept.items.length} previous items and ${kept.listings.length} listings`
+  );
+  return kept;
+});
+
+if (failed.length === FEEDS.length) {
+  console.error("Every shop feed failed; leaving src/data/imported.ts untouched.");
+  process.exit(1);
+}
 
 // Same product often exists in both feeds; keep the official iBloom copy.
 const seenNames = new Set(ibloom.items.map((i) => i.name.toLowerCase()));
