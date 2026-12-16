@@ -2616,7 +2616,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mocchiri-daruma-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2625,7 +2625,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-i-love-peach-prince",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.09,
+    "price": 11.06,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2634,7 +2634,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-big-burger",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 16.49,
+    "price": 16.46,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2643,7 +2643,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pyos-tokimeki-squishy",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2652,7 +2652,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-uwanosorakajiu-bou",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 9.01,
+    "price": 8.99,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2661,7 +2661,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-premium-shortcake-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2670,7 +2670,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-sushi-restaurant-nigiri",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2679,7 +2679,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-baby-hamster-surprise-egg-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2688,7 +2688,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-piyotama-surprise-egg",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2697,7 +2697,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pancake-crab",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.95,
+    "price": 10.93,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2706,7 +2706,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-jellipy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2714,8 +2714,8 @@ export const importedStockListings: StockListing[] = [
     "id": "sl-ibloom-puchi-monaka",
     "squishyId": "ibloom-puchi-monaka",
     "retailerId": "i-bloom-shop",
-    "inStock": true,
-    "price": 8.18,
+    "inStock": false,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2724,7 +2724,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-kagami-mochi",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2732,8 +2732,8 @@ export const importedStockListings: StockListing[] = [
     "id": "sl-ibloom-marmo-sox",
     "squishyId": "ibloom-marmo-sox",
     "retailerId": "i-bloom-shop",
-    "inStock": true,
-    "price": 8.18,
+    "inStock": false,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2742,7 +2742,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-paopao-restaurant",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2751,7 +2751,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-shimaenaga-surprise-egg",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2760,7 +2760,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pom-the-puppy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2769,7 +2769,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cloud-cream-bread",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2778,7 +2778,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pomeranian-mochi",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2787,7 +2787,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chubby-fluffy-penguin",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2796,7 +2796,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fluffy-dog",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.95,
+    "price": 10.93,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2805,7 +2805,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-i-love-strawberry-queen",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 41.57,
+    "price": 41.49,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2814,7 +2814,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pain-du-matin-mini",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2823,7 +2823,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fukkura-onigiri-6",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.93,
+    "price": 6.92,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2832,7 +2832,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fukkura-onigiri-5",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 6.93,
+    "price": 6.92,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2841,7 +2841,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fukkura-onigiri-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.93,
+    "price": 6.92,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2850,7 +2850,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-angel-cat-6",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2859,7 +2859,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-poo-caca-boo-queen",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 41.57,
+    "price": 41.49,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2868,7 +2868,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pancake-tower",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 22.17,
+    "price": 22.13,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2877,7 +2877,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-i-love-peach-king-2",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 69.29,
+    "price": 69.15,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2886,7 +2886,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-donut-puchi-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2895,7 +2895,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mikepan",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 17.18,
+    "price": 17.15,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2904,7 +2904,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chigiripan-pom",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2913,7 +2913,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-twisted-doughnut-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.78,
+    "price": 11.76,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2922,7 +2922,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-soft-bagel-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2931,7 +2931,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-melon-bread-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.78,
+    "price": 11.76,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2940,7 +2940,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-baguette-dog",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.7,
+    "price": 9.68,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2949,7 +2949,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-melon-bread-queen",
     "retailerId": "i-bloom-shop",
     "inStock": true,
-    "price": 41.57,
+    "price": 41.49,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2958,7 +2958,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallow-bear-marmo-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2967,7 +2967,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-soft-croissant-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2976,7 +2976,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallow-bear-marmo",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2985,7 +2985,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-soft-croissant",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -2994,7 +2994,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pieniuni-bread",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.33,
+    "price": 12.31,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3003,7 +3003,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-harajuku-monster-degora",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.64,
+    "price": 11.62,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3012,7 +3012,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-choco-cornet-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3030,7 +3030,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-puchis-fruit-daifuku",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.31,
+    "price": 8.3,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3039,7 +3039,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fuwafuwa-puchi-pancake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3048,7 +3048,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-angel-dolphin",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3057,7 +3057,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-angel-bunny",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3066,7 +3066,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mokyu-bread",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.33,
+    "price": 12.31,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3075,7 +3075,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-sweet-bean-bun-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.73,
+    "price": 8.71,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3084,7 +3084,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mousse-bread-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.89,
+    "price": 12.86,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3093,7 +3093,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-atsugiri-milk-toast",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3101,8 +3101,8 @@ export const importedStockListings: StockListing[] = [
     "id": "sl-ibloom-i-love-peach-queen-2",
     "squishyId": "ibloom-i-love-peach-queen-2",
     "retailerId": "i-bloom-shop",
-    "inStock": true,
-    "price": 41.57,
+    "inStock": false,
+    "price": 41.49,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3111,7 +3111,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-bread",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.33,
+    "price": 12.31,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3120,7 +3120,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-premium-table-roll-smallduet",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3129,7 +3129,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-angel-cat-7",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3138,7 +3138,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cheese-cake-mini",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3147,7 +3147,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cheesecake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 19.4,
+    "price": 19.36,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3156,7 +3156,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-minitomato",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3165,7 +3165,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-cup-cake-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3174,7 +3174,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chigiripan-yamyamsan",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3183,7 +3183,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlobox-ibloom-characters-6",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3192,7 +3192,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-ilove-peach-baby",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3201,7 +3201,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlobox-ibloom-characters-4",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3210,7 +3210,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-squishy-sweets-series-mini2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3219,7 +3219,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chubby-fluffy-tanuki",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3228,7 +3228,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-bread-series-mini",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3237,7 +3237,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-wan-pancake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 16.63,
+    "price": 16.6,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3246,7 +3246,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-smowanko",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3255,7 +3255,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-sacher-torte-mini-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3264,7 +3264,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chigiripan-puchi",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3273,7 +3273,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-macaron-puchi",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3282,7 +3282,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fluffy-butter-bread",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3291,7 +3291,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-jam-danish2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3300,7 +3300,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-baguette",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 20.79,
+    "price": 20.75,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3309,7 +3309,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-jam-danish",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3318,7 +3318,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-sacher-torte-1",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 20.79,
+    "price": 20.75,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3327,7 +3327,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cream-bread-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3336,7 +3336,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-puchi-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3345,7 +3345,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chick-dumpling-bbim",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3354,7 +3354,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-ikkin-bakery-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.95,
+    "price": 10.93,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3363,7 +3363,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-old-fashioned-donut-cat",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3372,7 +3372,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-flapjack-octopus",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3381,7 +3381,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chubby-fluffy-shimaenaga-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3390,7 +3390,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-karaageinu",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.43,
+    "price": 11.41,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3399,7 +3399,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlobox-ibloom-characters-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3408,7 +3408,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-yawami-banana-big3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 13.86,
+    "price": 13.83,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3417,7 +3417,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-batard-de-prime",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.47,
+    "price": 12.45,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3426,7 +3426,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-nyan-pan-cake-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 16.63,
+    "price": 16.6,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3435,7 +3435,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-uwanosorakajiu-bou-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.01,
+    "price": 8.99,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3444,7 +3444,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-pettydust",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3453,7 +3453,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-good-night-marmo",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3462,7 +3462,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mentaiko-baguette",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.47,
+    "price": 12.45,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3471,7 +3471,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-focaccia",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.78,
+    "price": 11.76,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3480,7 +3480,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-poo-caca-boo2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3489,7 +3489,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-pizza",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.47,
+    "price": 12.45,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3498,7 +3498,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chubby-fluffy-hamster",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3507,7 +3507,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-angel-unicorn",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.91,
+    "price": 9.89,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3516,7 +3516,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-donut-angel-bunny",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3525,7 +3525,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-yamyamsan",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.05,
+    "price": 10.03,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3534,7 +3534,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-sourdough-komugineko",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.64,
+    "price": 11.62,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3543,7 +3543,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-puchi-taiyaki",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3552,7 +3552,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pieniuni-mashlo-squisy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3561,7 +3561,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-donut-marmo",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.01,
+    "price": 8.99,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3570,7 +3570,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fukumochi-manekineko",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3579,7 +3579,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-cup-cake-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3588,7 +3588,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallow-bear-marmo-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3597,7 +3597,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-premium-sushi-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3606,7 +3606,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-car",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3615,7 +3615,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-french-cruller-dog",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3624,7 +3624,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-donut-pieniuni",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3633,7 +3633,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-kemomimi-take-squishy2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3642,7 +3642,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-cup-cake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3651,7 +3651,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallowbear",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 13.86,
+    "price": 13.83,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3660,7 +3660,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-bloomy-apple-pie",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 20.79,
+    "price": 20.75,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3669,7 +3669,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pyokotama-surprise-egg",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3678,7 +3678,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-big-choco-monster-cookie2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 5.54,
+    "price": 5.53,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3696,7 +3696,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-ilovestrawberry-princess",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.1,
+    "price": 6.09,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3705,7 +3705,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-macaron-marshmallowbear",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3714,7 +3714,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-long-fluffy-bread",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 19.12,
+    "price": 19.09,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3732,7 +3732,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-strawberry-lottery-2511",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.45,
+    "price": 9.43,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3741,7 +3741,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-poocacaboo2-set",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 15.12,
+    "price": 15.09,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3750,7 +3750,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-poocacaboo-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3759,7 +3759,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-madeleine-sea-otter",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3768,7 +3768,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-donut-degora",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3777,7 +3777,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-potato",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3786,7 +3786,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-morumark",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3795,7 +3795,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-harajuku-monster-degora3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.64,
+    "price": 11.62,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3804,7 +3804,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-hannari-kimono",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3813,7 +3813,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-bouwaitsudemouwanosora",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3822,7 +3822,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-pyos",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3831,7 +3831,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-2025-spring-set",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 37.41,
+    "price": 37.34,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3840,7 +3840,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallow-cake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3849,7 +3849,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-big-burger-tower",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 24.25,
+    "price": 24.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3858,7 +3858,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmonaka-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3867,7 +3867,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-creamy-potato-baguette",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3876,7 +3876,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-puchi-cat-soda-pajama",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3885,7 +3885,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlobox-ibloom-characters-5",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3894,7 +3894,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-pieniuni-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3903,7 +3903,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fuwamochi-marmo-mochi",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3912,7 +3912,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-pieniuni",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3921,7 +3921,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-whippedcream-puchi-ballchain",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3930,7 +3930,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlobox-ibloom-characters-3",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3939,7 +3939,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-ikkin-tencho-sweets",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3948,7 +3948,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-numeric-keypad",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3957,7 +3957,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chigiri-pan-wanpancake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3966,7 +3966,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-millefeuille-aux-fraises",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3975,7 +3975,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-pretzel",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.09,
+    "price": 11.06,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3984,7 +3984,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-chigiripan-angelbunny",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -3993,7 +3993,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cutiechoucream-sheratan",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4002,7 +4002,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallow-bear-crepe-mini",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4011,7 +4011,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-daisuki-wakepan-nyanpan-wanpan",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4020,7 +4020,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-devil-cat-2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4029,7 +4029,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-puni-puru-pudding",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4038,7 +4038,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-big-strawberry-shortcake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4047,7 +4047,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fuwa-yuki-shaved-ice",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4056,7 +4056,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-danish-flowery",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 16.63,
+    "price": 16.6,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4065,7 +4065,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mou-mou-doll",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.24,
+    "price": 6.22,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4074,7 +4074,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-nyan-nyan-rollcake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4083,7 +4083,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-boule-de-campagne",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 18.01,
+    "price": 17.98,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4092,7 +4092,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-danish-roll",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4101,7 +4101,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mikepan-mini",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4110,7 +4110,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fluffy-roll-cake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4119,7 +4119,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fluffy-marmo-dorayaki",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4128,7 +4128,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-gyutto-morino-milk-squishy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4137,7 +4137,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-fuwa-fuwa-nyanpan-cake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.62,
+    "price": 7.61,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4146,7 +4146,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-french-fried-potato-mashlo-squishy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.62,
+    "price": 7.61,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4155,7 +4155,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-milk-toast-mini-milky-color-closed",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.16,
+    "price": 4.15,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4164,7 +4164,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-double-icecream",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.39,
+    "price": 10.37,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4182,7 +4182,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cutie-chocolate",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.79,
+    "price": 6.78,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4191,7 +4191,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-angel-puppy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4200,7 +4200,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-universe-cat-uni",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4209,7 +4209,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-angel-unicorn2",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.91,
+    "price": 9.89,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4218,7 +4218,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-work-cat-squishy-figure-nigiri-yoshi",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 12.47,
+    "price": 12.45,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4227,7 +4227,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-milk-toast-reborn",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4236,7 +4236,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-goodnight-puchi",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.87,
+    "price": 8.85,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4245,7 +4245,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-melty-marmo",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4254,7 +4254,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-moon-cake",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.62,
+    "price": 7.61,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4263,7 +4263,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-millie-whale",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4272,7 +4272,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-karaageinu-ballchain",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4281,7 +4281,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallow-ghost",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4290,7 +4290,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-maison-terrier-cupcakedog-squishy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4299,7 +4299,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-balloon-dog",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4308,7 +4308,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marmo-mt-fuji",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4317,7 +4317,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cheese-mouse",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.95,
+    "price": 10.93,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4326,7 +4326,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-marshmallow-bear-egg",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4335,7 +4335,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-chubby-fluffy-hamster",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4344,7 +4344,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-coppepan-dog",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4353,7 +4353,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-maison-terrier-sweets-squishy",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 5.68,
+    "price": 5.67,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4362,7 +4362,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-kon-the-jewel-fox",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.56,
+    "price": 9.54,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4371,7 +4371,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-table-roll-mini",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4380,7 +4380,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-harajuku-monster-degora-ghost",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 11.64,
+    "price": 11.62,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4389,7 +4389,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-rainyday-bunny",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 8.18,
+    "price": 8.16,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4398,7 +4398,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-bagel-dog",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4407,7 +4407,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-i-love-apple-princess",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 6.1,
+    "price": 6.09,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4416,7 +4416,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-electric-dragon-blitz",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 10.25,
+    "price": 10.23,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4425,7 +4425,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-icecream-bunny-mello",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 9.22,
+    "price": 9.2,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4434,7 +4434,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-swaddled-baby-surprise-egg",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 4.85,
+    "price": 4.84,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4443,7 +4443,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-mashlo-macaron-harajukubear",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 7.48,
+    "price": 7.47,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },
@@ -4452,7 +4452,7 @@ export const importedStockListings: StockListing[] = [
     "squishyId": "ibloom-cp-liquid-neko",
     "retailerId": "i-bloom-shop",
     "inStock": false,
-    "price": 2.52,
+    "price": 2.51,
     "currency": "USD",
     "lastChecked": "2026-12-16"
   },

@@ -27,7 +27,7 @@ export const amazonStock: Record<string, AmazonStockEntry> = {
   "B0GMXRYG9H": {
     "inStock": true,
     "availabilityText": "In Stock (inferred from buy box)",
-    "lastChecked": "2026-12-15"
+    "lastChecked": "2026-12-16"
   },
   "B0GXQFYS66": {
     "inStock": false,
